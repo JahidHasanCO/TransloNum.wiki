@@ -1,0 +1,1 @@
+![](https://github.com/JahidHasanCO/TransloNum/blob/master/ART/Screenshot_20210728-161700.png)
